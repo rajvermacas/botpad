@@ -10,6 +10,11 @@ interface DeleteTaskParameters {
   title: string;
 }
 
+interface CalculatorParameters {
+  a: number;
+  b: number;
+}
+
 export async function createTask(
   context: TurnContext,
   state: ApplicationTurnState,
@@ -40,4 +45,26 @@ export async function deleteTask(
   }
   delete state.conversation.tasks[parameters.title];
   return "task deleted, think about your next action";
+}
+
+export async function add(
+  context: TurnContext,
+  state: ApplicationTurnState,
+  parameters: CalculatorParameters
+): Promise<string> {
+  console.log(`Calculator: Adding ${parameters.a} + ${parameters.b}`);
+  const result = parameters.a + parameters.b;
+  console.log(`Calculator: Result = ${result}`);
+  return `${result}`;
+}
+
+export async function subtract(
+  context: TurnContext,
+  state: ApplicationTurnState,
+  parameters: CalculatorParameters
+): Promise<string> {
+  console.log(`Calculator: Subtracting ${parameters.a} - ${parameters.b}`);
+  const result = parameters.a - parameters.b;
+  console.log(`Calculator: Result = ${result}`);
+  return `${result}`;
 }

@@ -35,5 +35,47 @@
                 "title"
             ]
         }
+    },
+    {
+        "name": "add",
+        "description": "Add two numbers together and return the sum",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "a": {
+                    "type": "number",
+                    "description": "The first number to add"
+                },
+                "b": {
+                    "type": "number",
+                    "description": "The second number to add"
+                }
+            },
+            "required": [
+                "a",
+                "b"
+            ]
+        }
+    },
+    {
+        "name": "subtract",
+        "description": "Subtract the second number from the first number and return the difference",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "a": {
+                    "type": "number",
+                    "description": "The number to subtract from (minuend)"
+                },
+                "b": {
+                    "type": "number",
+                    "description": "The number to subtract (subtrahend)"
+                }
+            },
+            "required": [
+                "a",
+                "b"
+            ]
+        }
     }
 ]

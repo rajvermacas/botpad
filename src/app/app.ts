@@ -6,7 +6,7 @@ import config from "../config";
 import { Application, ActionPlanner, OpenAIModel, PromptManager } from "@microsoft/teams-ai";
 import { ApplicationTurnState } from "./turnState";
 import { resetMessage } from "./messages";
-import { createTask, deleteTask } from "./actions";
+import { createTask, deleteTask, add, subtract } from "./actions";
 
 // Create AI components
 const model = new OpenAIModel({
@@ -44,5 +44,7 @@ app.message("reset", resetMessage);
 
 app.ai.action("createTask", createTask);
 app.ai.action("deleteTask", deleteTask);
+app.ai.action("add", add);
+app.ai.action("subtract", subtract);
 
 export default app;
