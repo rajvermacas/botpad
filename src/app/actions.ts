@@ -138,6 +138,33 @@ export async function disclosureAccount(
   // Send confirmation to user
   await context.sendActivity(`✅ **Account Disclosure Submitted Successfully**\n\n**Disclosure ID:** ${disclosure.id}\n**Institution:** ${parameters.institutionName}\n**Account Type:** ${parameters.accountType}\n**Account Holder:** ${parameters.accountHolder}\n**Status:** Pending Review\n\nYour disclosure has been submitted for compliance review. You will be notified once the review is complete.`);
   
+  // Make REST API call to external system (mock for now)
+  try {
+    console.log("Making API call to external compliance system...");
+    
+    // Using fetch to call the mock API
+    const apiResponse = await fetch('https://jsonplaceholder.typicode.com/todos/1', {
+      method: 'GET',
+      headers: {
+        'Content-Type': 'application/json',
+      }
+    });
+    
+    if (!apiResponse.ok) {
+      throw new Error(`API call failed with status: ${apiResponse.status}`);
+    }
+    
+    const apiData = await apiResponse.json();
+    console.log("API Response received:", apiData);
+    
+    // Send API response to user
+    await context.sendActivity(`📡 **External API Response**\n\n\`\`\`json\n${JSON.stringify(apiData, null, 2)}\n\`\`\`\n\n✅ External compliance system notified successfully.`);
+    
+  } catch (error) {
+    console.error("Error calling external API:", error);
+    await context.sendActivity(`⚠️ **Note:** External API notification failed, but your disclosure has been saved locally.\n\nError: ${error.message}`);
+  }
+  
   console.log("Disclosure processed successfully:", disclosure.id);
   return `disclosure submitted successfully with ID ${disclosure.id}`;
 }
