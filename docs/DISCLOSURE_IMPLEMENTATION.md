@@ -12,7 +12,7 @@ Implemented Phase 1 of the Employee Personal Investment Account Disclosure syste
 - Extended `ConversationState` to include `disclosures` array
 
 #### Action Implementation (`src/app/actions.ts`)
-- Created `DisclosureParameters` interface with 8 required fields
+- Created `DisclosureParameters` interface with 7 required fields
 - Implemented `disclosureAccount` function with comprehensive validation
 - Added Policy Checker logic for real-time validation
 
@@ -29,8 +29,7 @@ Implemented Phase 1 of the Employee Personal Investment Account Disclosure syste
 4. **accountHolder** (enum) - Employee, Spouse, or Dependent
 5. **relationToEmployee** (string, optional) - Required if holder is not Employee
 6. **effectiveDate** (string) - YYYY-MM-DD format
-7. **tradingAuthority** (enum) - Trading authority confirmation
-8. **attestation** (boolean) - Confirms account holds securities subject to policy
+7. **attestation** (boolean) - Confirms account holds securities subject to policy
 
 ### 3. Validation Rules
 

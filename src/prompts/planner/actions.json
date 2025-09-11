@@ -68,11 +68,6 @@
                     "type": "string",
                     "description": "The date the account was opened (format: YYYY-MM-DD)"
                 },
-                "tradingAuthority": {
-                    "type": "string",
-                    "enum": ["I have trading authority", "My spouse has trading authority", "No trading authority - managed account"],
-                    "description": "Who has trading authority for this account"
-                },
                 "attestation": {
                     "type": "boolean",
                     "description": "Confirmation that this account holds securities or instruments subject to company disclosure policy"
@@ -84,7 +79,6 @@
                 "accountNumber",
                 "accountHolder",
                 "effectiveDate",
-                "tradingAuthority",
                 "attestation"
             ]
         }

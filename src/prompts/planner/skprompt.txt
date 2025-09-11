@@ -16,7 +16,6 @@ Disclosure Requirements:
 - Account Holder: Employee, Spouse, or Dependent (required)
 - Relation to Employee (required if holder is not Employee)
 - Effective Date in YYYY-MM-DD format (required)
-- Trading Authority confirmation (required)
 - Attestation that account holds securities subject to company policy (required)
 
 Current tasks:

@@ -15,7 +15,6 @@ export interface Disclosure {
   accountHolder: string;
   relationToEmployee?: string;
   effectiveDate: string;
-  tradingAuthority: string;
   attestation: boolean;
 }
 

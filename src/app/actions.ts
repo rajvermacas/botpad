@@ -17,7 +17,6 @@ interface DisclosureParameters {
   accountHolder: "Employee" | "Spouse" | "Dependent";
   relationToEmployee?: string;
   effectiveDate: string;
-  tradingAuthority: "I have trading authority" | "My spouse has trading authority" | "No trading authority - managed account";
   attestation: boolean;
 }
 
@@ -87,10 +86,6 @@ export async function disclosureAccount(
   
   if (!parameters.effectiveDate) {
     validationErrors.push("Effective Date of Account Opening is required");
-  }
-  
-  if (!parameters.tradingAuthority) {
-    validationErrors.push("Trading Authority confirmation is required");
   }
   
   if (!parameters.attestation) {

@@ -5,7 +5,6 @@
     "accountNumber": "1234567890",
     "accountHolder": "Employee",
     "effectiveDate": "2024-01-15",
-    "tradingAuthority": "I have trading authority",
     "attestation": true
   },
   "validSpouseAccount": {
@@ -15,7 +14,6 @@
     "accountHolder": "Spouse",
     "relationToEmployee": "Wife",
     "effectiveDate": "2024-02-01",
-    "tradingAuthority": "My spouse has trading authority",
     "attestation": true
   },
   "validDependentAccount": {
@@ -25,7 +23,6 @@
     "accountHolder": "Dependent",
     "relationToEmployee": "Son",
     "effectiveDate": "2024-03-10",
-    "tradingAuthority": "No trading authority - managed account",
     "attestation": true
   },
   "validManagedAccount": {
@@ -34,7 +31,6 @@
     "accountNumber": "7777888899",
     "accountHolder": "Employee",
     "effectiveDate": "2023-12-01",
-    "tradingAuthority": "No trading authority - managed account",
     "attestation": true
   }
 }

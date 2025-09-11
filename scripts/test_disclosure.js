@@ -10,7 +10,6 @@ const testScenarios = [
       accountNumber: "1234567890",
       accountHolder: "Employee",
       effectiveDate: "2024-01-15",
-      tradingAuthority: "I have trading authority",
       attestation: true
     },
     expectedResult: "success"
@@ -24,7 +23,6 @@ const testScenarios = [
       accountHolder: "Spouse",
       relationToEmployee: "Wife",
       effectiveDate: "2024-02-01",
-      tradingAuthority: "My spouse has trading authority",
       attestation: true
     },
     expectedResult: "success"
@@ -37,7 +35,6 @@ const testScenarios = [
       accountNumber: "5555555555",
       accountHolder: "Employee",
       effectiveDate: "2024-03-01",
-      tradingAuthority: "I have trading authority",
       attestation: true
     },
     expectedResult: "validation_error"
@@ -50,7 +47,6 @@ const testScenarios = [
       accountNumber: "1111111111",
       accountHolder: "Dependent",
       effectiveDate: "2024-01-20",
-      tradingAuthority: "No trading authority - managed account",
       attestation: true
     },
     expectedResult: "validation_error"
@@ -63,7 +59,6 @@ const testScenarios = [
       accountNumber: "2222222222",
       accountHolder: "Employee",
       effectiveDate: "01/15/2024",
-      tradingAuthority: "I have trading authority",
       attestation: true
     },
     expectedResult: "validation_error"
@@ -76,7 +71,6 @@ const testScenarios = [
       accountNumber: "3333333333",
       accountHolder: "Employee",
       effectiveDate: "2024-02-15",
-      tradingAuthority: "I have trading authority",
       attestation: false
     },
     expectedResult: "validation_error"
@@ -89,7 +83,6 @@ const testScenarios = [
       accountNumber: "4444444444",
       accountHolder: "Employee",
       effectiveDate: "2024-01-10",
-      tradingAuthority: "I have trading authority",
       attestation: true
     },
     expectedResult: "success_with_warning"
