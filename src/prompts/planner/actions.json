@@ -35,5 +35,58 @@
                 "title"
             ]
         }
+    },
+    {
+        "name": "disclosureAccount",
+        "description": "Submit a new personal investment account disclosure for compliance review",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "institutionName": {
+                    "type": "string",
+                    "description": "The name of the financial institution (e.g., Fidelity, Charles Schwab)"
+                },
+                "accountType": {
+                    "type": "string",
+                    "enum": ["Brokerage", "IRA", "401k", "Savings", "Other"],
+                    "description": "The type of investment account"
+                },
+                "accountNumber": {
+                    "type": "string",
+                    "description": "The account number (will be masked for security)"
+                },
+                "accountHolder": {
+                    "type": "string",
+                    "enum": ["Employee", "Spouse", "Dependent"],
+                    "description": "Who holds the account"
+                },
+                "relationToEmployee": {
+                    "type": "string",
+                    "description": "Relationship to employee if account holder is not the employee (e.g., Wife, Son, Daughter)"
+                },
+                "effectiveDate": {
+                    "type": "string",
+                    "description": "The date the account was opened (format: YYYY-MM-DD)"
+                },
+                "tradingAuthority": {
+                    "type": "string",
+                    "enum": ["I have trading authority", "My spouse has trading authority", "No trading authority - managed account"],
+                    "description": "Who has trading authority for this account"
+                },
+                "attestation": {
+                    "type": "boolean",
+                    "description": "Confirmation that this account holds securities or instruments subject to company disclosure policy"
+                }
+            },
+            "required": [
+                "institutionName",
+                "accountType",
+                "accountNumber",
+                "accountHolder",
+                "effectiveDate",
+                "tradingAuthority",
+                "attestation"
+            ]
+        }
     }
 ]

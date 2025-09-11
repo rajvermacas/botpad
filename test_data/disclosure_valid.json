@@ -1,0 +1,40 @@
+{
+  "validEmployeeAccount": {
+    "institutionName": "Fidelity",
+    "accountType": "Brokerage",
+    "accountNumber": "1234567890",
+    "accountHolder": "Employee",
+    "effectiveDate": "2024-01-15",
+    "tradingAuthority": "I have trading authority",
+    "attestation": true
+  },
+  "validSpouseAccount": {
+    "institutionName": "Charles Schwab",
+    "accountType": "IRA",
+    "accountNumber": "9876543210",
+    "accountHolder": "Spouse",
+    "relationToEmployee": "Wife",
+    "effectiveDate": "2024-02-01",
+    "tradingAuthority": "My spouse has trading authority",
+    "attestation": true
+  },
+  "validDependentAccount": {
+    "institutionName": "Vanguard",
+    "accountType": "401k",
+    "accountNumber": "5551234567",
+    "accountHolder": "Dependent",
+    "relationToEmployee": "Son",
+    "effectiveDate": "2024-03-10",
+    "tradingAuthority": "No trading authority - managed account",
+    "attestation": true
+  },
+  "validManagedAccount": {
+    "institutionName": "Morgan Stanley",
+    "accountType": "Brokerage",
+    "accountNumber": "7777888899",
+    "accountHolder": "Employee",
+    "effectiveDate": "2023-12-01",
+    "tradingAuthority": "No trading authority - managed account",
+    "attestation": true
+  }
+}

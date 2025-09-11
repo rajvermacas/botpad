@@ -1,0 +1,67 @@
+{
+  "missingInstitution": {
+    "institutionName": "",
+    "accountType": "401k",
+    "accountNumber": "5555555555",
+    "accountHolder": "Employee",
+    "effectiveDate": "2024-03-01",
+    "tradingAuthority": "I have trading authority",
+    "attestation": true,
+    "expectedError": "Financial Institution Name is required"
+  },
+  "missingRelationForNonEmployee": {
+    "institutionName": "Vanguard",
+    "accountType": "Brokerage",
+    "accountNumber": "1111111111",
+    "accountHolder": "Dependent",
+    "effectiveDate": "2024-01-20",
+    "tradingAuthority": "No trading authority - managed account",
+    "attestation": true,
+    "expectedError": "Relation to Employee is required when account holder is not the employee"
+  },
+  "wrongDateFormat": {
+    "institutionName": "TD Ameritrade",
+    "accountType": "Brokerage",
+    "accountNumber": "2222222222",
+    "accountHolder": "Employee",
+    "effectiveDate": "01/15/2024",
+    "tradingAuthority": "I have trading authority",
+    "attestation": true,
+    "expectedError": "Effective Date must be in YYYY-MM-DD format"
+  },
+  "missingAttestation": {
+    "institutionName": "E*TRADE",
+    "accountType": "IRA",
+    "accountNumber": "3333333333",
+    "accountHolder": "Employee",
+    "effectiveDate": "2024-02-15",
+    "tradingAuthority": "I have trading authority",
+    "attestation": false,
+    "expectedError": "Attestation is required - you must confirm this account holds securities subject to company disclosure policy"
+  },
+  "missingAccountNumber": {
+    "institutionName": "Robinhood",
+    "accountType": "Brokerage",
+    "accountNumber": "",
+    "accountHolder": "Employee",
+    "effectiveDate": "2024-04-01",
+    "tradingAuthority": "I have trading authority",
+    "attestation": true,
+    "expectedError": "Account Number is required"
+  },
+  "missingMultipleFields": {
+    "institutionName": "",
+    "accountType": "Brokerage",
+    "accountNumber": "",
+    "accountHolder": "Spouse",
+    "effectiveDate": "2024-05-01",
+    "tradingAuthority": "My spouse has trading authority",
+    "attestation": false,
+    "expectedErrors": [
+      "Financial Institution Name is required",
+      "Account Number is required",
+      "Relation to Employee is required when account holder is not the employee",
+      "Attestation is required"
+    ]
+  }
+}
