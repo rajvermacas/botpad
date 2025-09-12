@@ -4,7 +4,7 @@ const config = {
   MicrosoftAppTenantId: process.env.BOT_TENANT_ID,
   MicrosoftAppPassword: process.env.BOT_PASSWORD,
   openAIKey: process.env.OPENAI_API_KEY,
-  openAIModelName: "gpt-4o",
+  openAIModelName: "gpt-4.1",
 };
 
 export default config;

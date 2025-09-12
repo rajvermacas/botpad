@@ -13,7 +13,7 @@ This is a Microsoft Teams AI Agent application built with the Teams AI Library. 
 1. **Entry Point** (`src/index.ts`): Express server listening on port 3978, handles `/api/messages` endpoint
 2. **Bot Adapter** (`src/adapter.ts`): Configures BotFrameworkAdapter with Teams-specific settings
 3. **Application Logic** (`src/app/app.ts`): Main AI application using Teams AI Library with:
-   - OpenAI model integration (GPT-4o by default)
+   - OpenAI model integration (GPT-4.1 by default)
    - ActionPlanner for handling user intents
    - Memory storage for conversation state
    - Feedback loop support
